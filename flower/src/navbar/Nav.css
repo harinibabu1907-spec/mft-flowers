@@ -1,0 +1,56 @@
+li{
+    display:inline
+}
+.one{
+    background-color: rgb(240, 137, 154);
+    padding-top: 10px;
+    padding-bottom: 2px;
+}
+.or{
+    padding-left: 10%;
+}
+.but1{
+    padding-left: 10%;
+    padding-right: 10%;
+    border-radius: 15px;
+    padding-top: 8px;
+    padding-bottom: 8px;
+}
+.orr{
+    padding-left: 5%;
+}
+.but2{
+    padding-left:2%;
+    padding-right: 2%;
+    background-color: rgb(34, 141, 168);
+    color: white;
+    padding-top: 5px;
+    padding-bottom: 5px;
+    border-radius: 3px;
+}
+.map{
+  margin-right: 3PX;
+  width: 20PX;
+  padding-bottom: 2px;
+}
+.menn{
+    padding-left: 14%;
+    padding-right: 5px;
+}
+.men{
+    padding:17px;
+}
+.navv{
+    text-align: center;
+}
+.flo{
+    font-size: larger;
+    padding: 3%;
+}
+.two{
+    padding-top: 15px;
+}
+.orer{
+    text-decoration: none;
+    color: black;
+}

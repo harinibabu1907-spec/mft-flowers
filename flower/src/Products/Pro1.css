@@ -1,0 +1,46 @@
+.row7{
+    flex-wrap: wrap;
+    column-gap: 40px;
+    gap:40px
+    
+}
+.col11{
+    padding: 30px;
+}
+.card-body {
+  padding: 15px;
+}
+
+.card-title {
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.card-price {
+  color: #e63946;
+  font-size: 1rem;
+  font-weight: 700;
+  margin-bottom: 6px;
+}
+
+.card-text {
+  font-size: 0.9rem;
+  color: #777;
+}
+.heart {
+  position: absolute;
+  top: 10px;
+  right: 15px;
+  font-size: 22px;
+  color: #ff4d6d;
+  cursor: pointer;
+  transition: transform 0.2s ease, color 0.3s ease;
+  z-index: 2;
+}
+
+.heart:hover {
+  color: #d6336c;
+  transform: scale(1.2);
+}

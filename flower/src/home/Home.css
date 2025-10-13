@@ -1,0 +1,165 @@
+.four{
+    padding-top: 5%;
+}
+.row{
+    display:flex;
+    width: 90%;
+    margin-left: 5%;
+    column-gap:36px;
+    
+}
+.col1{
+   width:14%;
+   text-align: center;
+   font-size: larger;
+}
+
+.five{
+    padding-TOP:5%;
+    margin-top:5%;
+    padding: 3%;
+    background-color: rgb(194, 255, 255);
+   
+}
+.hedd{
+    text-align: center;
+    font-size: xx-large;
+}
+.six{
+    margin-top: 4%;
+    
+}
+.hed{
+    padding-left: 6%;
+    font-size: xx-large;
+    font-weight:700;
+}
+.row1{
+    display: flex;
+    column-gap: 50px;
+    padding-left:5%;
+    padding-top: 2%;
+}
+.image1 {
+  transition: transform 0.4s ease-in-out;
+}
+
+.card:hover .image1 {
+  transform: scale(1.1); 
+}
+.h4{
+    font-size: larger;
+}
+.seven{
+    margin-top: 3%;
+    padding-left: 8%;
+    
+}
+.eight{
+     margin-top: 5%;
+}
+.row3{
+    display: flex;
+    width: 90%;
+    margin-left: 6%;
+    column-gap: 30px;
+    margin-top: 3%;
+    text-align: center;
+    font-size: larger;
+}
+.col11{
+    width: 22%;
+    
+}
+.col12{
+    width: 22%;
+}
+
+.col13{
+    width: 22%;
+}
+
+.col14{
+    width: 22%;
+}
+.txt{
+    border: solid;
+    border-radius: 150px;
+    border-color: rgb(214, 196, 196);
+}
+.row4{
+    display: flex;
+    width: 90%;
+    margin-left: 6%;
+    column-gap: 30px;
+    margin-top: 7%;
+    text-align: center;
+    font-size: larger;
+    color: black;
+}
+.row5{
+    margin-top: 7%;
+    display: flex;
+    width: 78%;
+    margin-left: 10%;
+    border: solid;
+    border-color: rgb(214, 196, 196);
+}
+.col15{
+    width: 50%;
+    
+}
+.col16{
+    width: 50%;
+}
+.txt1{
+    border: solid;
+    border-color: rgb(214, 196, 196);
+
+}
+.Ten{
+    margin-top: 5%
+}
+.row6{
+    display: flex;
+    width: 90%;
+    margin-left: 8%;
+    margin-top: 3%;
+    column-gap: 30px;
+    text-align: center;
+    font-size: larger;
+    color: black;
+}
+.col17{
+    width: 30%;
+}
+.col18{
+    width: 30%;
+}
+.col19{
+    width: 30%;
+}
+.txt2{
+    border: solid;
+    border-radius: 200px;
+    border-color: rgb(214, 196, 196);
+}
+.row7{
+     display: flex;
+    width: 90%;
+    margin-left: 8%;
+    margin-top:7%;
+    column-gap: 35px;
+    text-align: center;
+    font-size: larger;
+    color: black;
+}
+.col20{
+    width: 30%;
+}
+.col21{
+    width: 30%;
+}
+.col22{
+    width: 30%;
+}
